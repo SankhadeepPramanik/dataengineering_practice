@@ -1,2 +1,1 @@
-select * from test_catalog.default.employee
-where employee_id = :emp_id
+select emp_id, emp_name from workspace.default.employee where emp_id= :id
